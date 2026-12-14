@@ -1,0 +1,11 @@
+Trophic_Niche,Total_Count,Train_Count,Locked_Test_Count
+Invertivore,5311,4248,1063
+Omnivore,1921,1536,385
+Frugivore,1202,961,241
+Aquatic predator,797,637,160
+Granivore,694,555,139
+Nectarivore,555,550,5
+Vertivore,319,277,42
+Herbivore terrestrial,95,91,4
+Herbivore aquatic,83,80,3
+Scavenger,22,22,0
