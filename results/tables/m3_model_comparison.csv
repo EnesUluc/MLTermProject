@@ -1,0 +1,13 @@
+Model,CV_Scheme,Tuned,Macro_F1_Mean,Macro_F1_Std,Train_Macro_F1_Mean,Overfit_Gap,Weighted_F1_Mean,Weighted_F1_Std,Macro_Prec_Mean,Macro_Rec_Mean,Accuracy_Mean,Accuracy_Std,Best_Params
+Dummy (Most Frequent),StratifiedKFold,False,0.0643,0.0,0.0643,0.0,0.3051,0.0004,0.0474,0.1,0.4743,0.0004,{}
+LogisticRegression,StratifiedKFold,True,0.5704,0.0199,0.605,0.0345,0.6324,0.0101,0.6149,0.5512,0.6586,0.0092,"{""clf__C"": 10.0, ""clf__class_weight"": null}"
+DecisionTree,StratifiedKFold,True,0.6323,0.0122,0.9999,0.3676,0.7004,0.0081,0.6437,0.6287,0.6993,0.0074,"{""clf__class_weight"": ""balanced"", ""clf__max_depth"": null, ""clf__min_samples_leaf"": 1}"
+RandomForest,StratifiedKFold,True,0.7629,0.0168,0.9999,0.237,0.8017,0.0066,0.7935,0.7454,0.8088,0.0056,"{""clf__class_weight"": null, ""clf__max_depth"": null, ""clf__min_samples_leaf"": 1}"
+HistGradientBoosting,StratifiedKFold,True,0.7219,0.0161,0.9954,0.2735,0.7912,0.008,0.7555,0.699,0.7955,0.0081,"{""clf__l2_regularization"": 1.0, ""clf__learning_rate"": 0.1, ""clf__max_depth"": null}"
+MLP,StratifiedKFold,True,0.7107,0.0215,0.7576,0.0469,0.7703,0.0086,0.7389,0.7025,0.7765,0.0093,"{""clf__alpha"": 0.01, ""clf__hidden_layer_sizes"": [128, 64]}"
+Dummy (Most Frequent),StratifiedGroupKFold,False,0.0727,0.01,0.0644,-0.0083,0.3147,0.0567,0.0541,0.1117,0.4814,0.0543,{}
+LogisticRegression,StratifiedGroupKFold,True,0.314,0.0815,0.618,0.304,0.5273,0.0692,0.3438,0.329,0.5778,0.068,"{""clf__C"": 10.0, ""clf__class_weight"": null}"
+DecisionTree,StratifiedGroupKFold,True,0.2762,0.0295,0.7618,0.4856,0.4941,0.0521,0.2979,0.2925,0.5187,0.0496,"{""clf__class_weight"": null, ""clf__max_depth"": 10, ""clf__min_samples_leaf"": 1}"
+RandomForest,StratifiedGroupKFold,True,0.3373,0.0365,0.9667,0.6293,0.5378,0.0333,0.3592,0.3759,0.5506,0.0356,"{""clf__class_weight"": ""balanced"", ""clf__max_depth"": 20, ""clf__min_samples_leaf"": 1}"
+HistGradientBoosting,StratifiedGroupKFold,True,0.3134,0.0362,0.9736,0.6601,0.5323,0.0397,0.381,0.321,0.5722,0.0406,"{""clf__l2_regularization"": 0.0, ""clf__learning_rate"": 0.05, ""clf__max_depth"": 10}"
+MLP,StratifiedGroupKFold,True,0.3665,0.0498,0.7555,0.389,0.5726,0.0273,0.4233,0.3813,0.5963,0.0316,"{""clf__alpha"": 0.01, ""clf__hidden_layer_sizes"": [128, 64]}"
