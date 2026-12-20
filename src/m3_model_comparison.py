@@ -1,5 +1,7 @@
 import json
+import numpy as np
 import pandas as pd
+import matplotlib.pyplot as plt
 from sklearn.dummy import DummyClassifier
 from sklearn.ensemble import HistGradientBoostingClassifier, RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
@@ -171,8 +173,100 @@ def main():
             results.append(row)
 
     out_path = tables_dir / "m3_model_comparison.csv"
-    pd.DataFrame(results).to_csv(out_path, index=False)
+    df = pd.DataFrame(results)
+    df.to_csv(out_path, index=False)
     print(f"[OK] Saved {len(results)} rows to {out_path}")
+
+    fig_dir = root / "results" / "figures"
+    fig_dir.mkdir(parents=True, exist_ok=True)
+
+    plt.rcParams.update({
+        "font.family": "sans-serif",
+        "font.size": 8.5,
+        "axes.titlesize": 10,
+        "axes.labelsize": 9,
+        "xtick.labelsize": 7.5,
+        "ytick.labelsize": 8,
+        "legend.fontsize": 7.8,
+        "figure.dpi": 300,
+        "axes.spines.top": False,
+        "axes.spines.right": False,
+    })
+
+    fig, axes = plt.subplots(1, 2, figsize=(9.4, 4.1))
+    model_order = [
+        "Dummy (Most Frequent)", "DecisionTree", "HistGradientBoosting",
+        "LogisticRegression", "RandomForest", "MLP"
+    ]
+    short_labels = ["Dummy", "Decision\nTree", "HistGB", "LogReg", "Random\nForest", "MLP"]
+    x = np.arange(len(model_order))
+    w = 0.36
+
+    # Panel (a): Macro F1
+    skf_sub = df[df["CV_Scheme"] == "StratifiedKFold"].set_index("Model").loc[model_order]
+    sgkf_sub = df[df["CV_Scheme"] == "StratifiedGroupKFold"].set_index("Model").loc[model_order]
+
+    b1 = axes[0].bar(
+        x - w / 2, skf_sub["Macro_F1_Mean"], w,
+        yerr=skf_sub["Macro_F1_Std"], capsize=3,
+        color="#64748b", label="StratifiedKFold (5-fold)"
+    )
+    sgkf_colors = ["#0f766e" if m != "MLP" else "#b45309" for m in model_order]
+    b2 = axes[0].bar(
+        x + w / 2, sgkf_sub["Macro_F1_Mean"], w,
+        yerr=sgkf_sub["Macro_F1_Std"], capsize=3,
+        color=sgkf_colors, label="StratifiedGroupKFold (Family1)"
+    )
+
+    for bar, val, std in zip(b1, skf_sub["Macro_F1_Mean"], skf_sub["Macro_F1_Std"]):
+        axes[0].text(bar.get_x() + bar.get_width() / 2, val + std + 0.015, f"{val:.2f}",
+                     ha="center", va="bottom", fontsize=6.5, color="#334155")
+    for bar, val, std, m in zip(b2, sgkf_sub["Macro_F1_Mean"], sgkf_sub["Macro_F1_Std"], model_order):
+        axes[0].text(bar.get_x() + bar.get_width() / 2, val + std + 0.015, f"{val:.2f}",
+                     ha="center", va="bottom", fontsize=6.5,
+                     color="#b45309" if m == "MLP" else "#0f766e", fontweight="bold")
+
+    axes[0].set_xticks(x)
+    axes[0].set_xticklabels(short_labels)
+    axes[0].set_ylabel("Macro F1 Score")
+    axes[0].set_ylim(0, 0.90)
+    axes[0].set_title("(a) Model Macro F1: Random vs. Family Split")
+    axes[0].grid(axis="y", linestyle="--", alpha=0.35)
+    axes[0].legend(loc="upper left", frameon=True)
+
+    # Panel (b): Overfitting Gap
+    gap_order = ["LogisticRegression", "DecisionTree", "RandomForest", "HistGradientBoosting", "MLP"]
+    gap_labels = ["LogReg", "Decision\nTree", "Random\nForest", "HistGB", "MLP"]
+    xg = np.arange(len(gap_order))
+
+    skf_g = df[df["CV_Scheme"] == "StratifiedKFold"].set_index("Model").loc[gap_order]
+    sgkf_g = df[df["CV_Scheme"] == "StratifiedGroupKFold"].set_index("Model").loc[gap_order]
+
+    bg1 = axes[1].bar(xg - w / 2, skf_g["Overfit_Gap"], w, color="#64748b", label="SKF Gap")
+    gap_colors = ["#b91c1c" if m != "MLP" else "#b45309" for m in gap_order]
+    bg2 = axes[1].bar(xg + w / 2, sgkf_g["Overfit_Gap"], w, color=gap_colors, label="SGKF Gap (Family Overfit)")
+
+    for bar, val in zip(bg1, skf_g["Overfit_Gap"]):
+        axes[1].text(bar.get_x() + bar.get_width() / 2, val + 0.015, f"{val:.2f}",
+                     ha="center", va="bottom", fontsize=6.5, color="#334155")
+    for bar, val, m in zip(bg2, sgkf_g["Overfit_Gap"], gap_order):
+        axes[1].text(bar.get_x() + bar.get_width() / 2, val + 0.015, f"{val:.2f}",
+                     ha="center", va="bottom", fontsize=6.5,
+                     color="#b45309" if m == "MLP" else "#991b1b", fontweight="bold")
+
+    axes[1].set_xticks(xg)
+    axes[1].set_xticklabels(gap_labels)
+    axes[1].set_ylabel("Overfit Gap (Train − Val Macro F1)")
+    axes[1].set_ylim(0, 0.80)
+    axes[1].set_title("(b) Taxonomic Overfitting Gap")
+    axes[1].grid(axis="y", linestyle="--", alpha=0.35)
+    axes[1].legend(loc="upper left", frameon=True)
+
+    plt.tight_layout()
+    fig_path = fig_dir / "fig6_m3_model_comparison.png"
+    fig.savefig(fig_path, dpi=300, bbox_inches="tight")
+    plt.close(fig)
+    print(f"[OK] Saved figure to {fig_path}")
 
 
 if __name__ == "__main__":
