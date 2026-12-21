@@ -1,0 +1,17 @@
+Experiment_Group,Experiment_Name,CV_Scheme,N_Classes,N_Features_In,Add_Ratios,Use_Scaling,Macro_F1_Mean,Macro_F1_Std,Train_Macro_F1_Mean,Overfit_Gap,Weighted_F1_Mean,Weighted_F1_Std,Macro_Prec_Mean,Macro_Rec_Mean,Accuracy_Mean,Accuracy_Std
+1_Feature_Ablation,Beak-Only (4),StratifiedKFold,10,4,False,True,0.2847,0.0097,0.2871,0.0024,0.4896,0.0037,0.3408,0.2696,0.5545,0.0046
+1_Feature_Ablation,Beak-Only (4),StratifiedGroupKFold,10,4,False,True,0.1869,0.0274,0.2871,0.1002,0.4271,0.066,0.2634,0.2016,0.507,0.0624
+1_Feature_Ablation,Body-Only (7),StratifiedKFold,10,7,False,True,0.4252,0.0281,0.426,0.0008,0.55,0.0069,0.5364,0.4011,0.6014,0.007
+1_Feature_Ablation,Body-Only (7),StratifiedGroupKFold,10,7,False,True,0.2143,0.0479,0.4097,0.1954,0.4644,0.0426,0.2596,0.2293,0.5359,0.0332
+1_Feature_Ablation,All-Morph (11),StratifiedKFold,10,11,False,True,0.5572,0.0274,0.5643,0.0072,0.6216,0.0093,0.6262,0.5266,0.6507,0.0075
+1_Feature_Ablation,All-Morph (11),StratifiedGroupKFold,10,11,False,True,0.2862,0.0838,0.5764,0.2902,0.5116,0.079,0.313,0.3015,0.5702,0.0769
+1_Feature_Ablation,All-Morph + Ratios (14),StratifiedKFold,10,11,True,True,0.5665,0.0229,0.5796,0.013,0.6305,0.0124,0.625,0.5411,0.6584,0.0105
+1_Feature_Ablation,All-Morph + Ratios (14),StratifiedGroupKFold,10,11,True,True,0.3097,0.0733,0.5904,0.2807,0.5207,0.0752,0.3492,0.3187,0.5747,0.0731
+2_Representation_and_Pruning,Raw (11),StratifiedKFold,10,11,False,False,0.4771,0.0253,0.4885,0.0115,0.5641,0.0051,0.5832,0.4438,0.6111,0.0041
+2_Representation_and_Pruning,Raw (11),StratifiedGroupKFold,10,11,False,False,0.2594,0.1056,0.4979,0.2385,0.4771,0.0995,0.3346,0.2659,0.5508,0.0893
+2_Representation_and_Pruning,log1p + StandardScaler (11),StratifiedKFold,10,11,False,True,0.5572,0.0274,0.5643,0.0072,0.6216,0.0093,0.6262,0.5266,0.6507,0.0075
+2_Representation_and_Pruning,log1p + StandardScaler (11),StratifiedGroupKFold,10,11,False,True,0.2862,0.0838,0.5764,0.2902,0.5116,0.079,0.313,0.3015,0.5702,0.0769
+2_Representation_and_Pruning,"Pruned Wings (9, Scaled)",StratifiedKFold,10,9,False,True,0.5445,0.0228,0.5512,0.0067,0.6029,0.0067,0.6128,0.5169,0.6377,0.0055
+2_Representation_and_Pruning,"Pruned Wings (9, Scaled)",StratifiedGroupKFold,10,9,False,True,0.2747,0.0727,0.5486,0.2739,0.5075,0.0803,0.3261,0.2906,0.5701,0.0805
+3_Sensitivity_9_Classes,All-Morph + Ratios (14) - 9 Classes,StratifiedKFold,9,11,True,True,0.5686,0.0082,0.5736,0.0051,0.6317,0.0058,0.6218,0.5421,0.6591,0.0058
+3_Sensitivity_9_Classes,All-Morph + Ratios (14) - 9 Classes,StratifiedGroupKFold,9,11,True,True,0.3062,0.0726,0.5776,0.2714,0.5248,0.0729,0.3326,0.3203,0.5788,0.0695
