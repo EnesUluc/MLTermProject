@@ -1,13 +1,13 @@
 Model,CV_Scheme,Tuned,Macro_F1_Mean,Macro_F1_Std,Train_Macro_F1_Mean,Overfit_Gap,Weighted_F1_Mean,Weighted_F1_Std,Macro_Prec_Mean,Macro_Rec_Mean,Accuracy_Mean,Accuracy_Std,Best_Params
 Dummy (Most Frequent),StratifiedKFold,False,0.0643,0.0,0.0643,0.0,0.3051,0.0004,0.0474,0.1,0.4743,0.0004,{}
-LogisticRegression,StratifiedKFold,True,0.5704,0.0199,0.605,0.0345,0.6324,0.0101,0.6149,0.5512,0.6586,0.0092,"{""clf__C"": 10.0, ""clf__class_weight"": null}"
-DecisionTree,StratifiedKFold,True,0.6323,0.0122,0.9999,0.3676,0.7004,0.0081,0.6437,0.6287,0.6993,0.0074,"{""clf__class_weight"": ""balanced"", ""clf__max_depth"": null, ""clf__min_samples_leaf"": 1}"
-RandomForest,StratifiedKFold,True,0.7629,0.0168,0.9999,0.237,0.8017,0.0066,0.7935,0.7454,0.8088,0.0056,"{""clf__class_weight"": null, ""clf__max_depth"": null, ""clf__min_samples_leaf"": 1}"
-HistGradientBoosting,StratifiedKFold,True,0.7219,0.0161,0.9954,0.2735,0.7912,0.008,0.7555,0.699,0.7955,0.0081,"{""clf__l2_regularization"": 1.0, ""clf__learning_rate"": 0.1, ""clf__max_depth"": null}"
+LogisticRegression,StratifiedKFold,True,0.5716,0.0203,0.6058,0.0342,0.6328,0.011,0.6166,0.5517,0.6588,0.0099,"{""clf__C"": 10.0, ""clf__class_weight"": null}"
+DecisionTree,StratifiedKFold,True,0.6289,0.0157,0.896,0.2672,0.6855,0.0091,0.614,0.6544,0.6834,0.0096,"{""clf__class_weight"": ""balanced"", ""clf__max_depth"": 15, ""clf__min_samples_leaf"": 1}"
+RandomForest,StratifiedKFold,True,0.7623,0.0145,0.9999,0.2376,0.8,0.0063,0.7919,0.7443,0.8073,0.0054,"{""clf__class_weight"": null, ""clf__max_depth"": null, ""clf__min_samples_leaf"": 1}"
+HistGradientBoosting,StratifiedKFold,True,0.7318,0.0213,0.994,0.2622,0.792,0.0079,0.7653,0.7101,0.797,0.0079,"{""clf__l2_regularization"": 1.0, ""clf__learning_rate"": 0.1, ""clf__max_depth"": 10}"
 MLP,StratifiedKFold,True,0.7107,0.0215,0.7576,0.0469,0.7703,0.0086,0.7389,0.7025,0.7765,0.0093,"{""clf__alpha"": 0.01, ""clf__hidden_layer_sizes"": [128, 64]}"
 Dummy (Most Frequent),StratifiedGroupKFold,False,0.0727,0.01,0.0644,-0.0083,0.3147,0.0567,0.0541,0.1117,0.4814,0.0543,{}
-LogisticRegression,StratifiedGroupKFold,True,0.314,0.0815,0.618,0.304,0.5273,0.0692,0.3438,0.329,0.5778,0.068,"{""clf__C"": 10.0, ""clf__class_weight"": null}"
-DecisionTree,StratifiedGroupKFold,True,0.2762,0.0295,0.7618,0.4856,0.4941,0.0521,0.2979,0.2925,0.5187,0.0496,"{""clf__class_weight"": null, ""clf__max_depth"": 10, ""clf__min_samples_leaf"": 1}"
-RandomForest,StratifiedGroupKFold,True,0.3373,0.0365,0.9667,0.6293,0.5378,0.0333,0.3592,0.3759,0.5506,0.0356,"{""clf__class_weight"": ""balanced"", ""clf__max_depth"": 20, ""clf__min_samples_leaf"": 1}"
-HistGradientBoosting,StratifiedGroupKFold,True,0.3134,0.0362,0.9736,0.6601,0.5323,0.0397,0.381,0.321,0.5722,0.0406,"{""clf__l2_regularization"": 0.0, ""clf__learning_rate"": 0.05, ""clf__max_depth"": 10}"
+LogisticRegression,StratifiedGroupKFold,True,0.3122,0.079,0.6174,0.3052,0.5271,0.0688,0.3424,0.3287,0.5776,0.0677,"{""clf__C"": 10.0, ""clf__class_weight"": null}"
+DecisionTree,StratifiedGroupKFold,True,0.2761,0.0295,0.7618,0.4857,0.4937,0.0517,0.2978,0.2923,0.5181,0.0492,"{""clf__class_weight"": null, ""clf__max_depth"": 10, ""clf__min_samples_leaf"": 1}"
+RandomForest,StratifiedGroupKFold,True,0.3271,0.0413,0.9987,0.6716,0.5278,0.0434,0.3706,0.3399,0.5793,0.0362,"{""clf__class_weight"": ""balanced"", ""clf__max_depth"": 20, ""clf__min_samples_leaf"": 1}"
+HistGradientBoosting,StratifiedGroupKFold,True,0.3131,0.0386,0.9695,0.6564,0.5325,0.0352,0.3625,0.3208,0.5723,0.0341,"{""clf__l2_regularization"": 1.0, ""clf__learning_rate"": 0.05, ""clf__max_depth"": null}"
 MLP,StratifiedGroupKFold,True,0.3665,0.0498,0.7555,0.389,0.5726,0.0273,0.4233,0.3813,0.5963,0.0316,"{""clf__alpha"": 0.01, ""clf__hidden_layer_sizes"": [128, 64]}"

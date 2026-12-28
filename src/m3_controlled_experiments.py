@@ -19,7 +19,7 @@ from features_and_pipelines import PRUNED_COLS, build_pipeline
 
 
 def evaluate_experiment(name, group, X, y, groups, cv_name, cv, add_ratios, use_scaling):
-    model = LogisticRegression(max_iter=1000, random_state=RANDOM_STATE)
+    model = LogisticRegression(solver="newton-cholesky", max_iter=1000, random_state=RANDOM_STATE)
     pipe = build_pipeline(model, add_ratios=add_ratios, use_scaling=use_scaling)
     scoring = get_scoring_dict()
 
@@ -31,7 +31,7 @@ def evaluate_experiment(name, group, X, y, groups, cv_name, cv, add_ratios, use_
         groups=groups if cv_name == "StratifiedGroupKFold" else None,
         scoring=scoring,
         return_train_score=True,
-        n_jobs=-1,
+        n_jobs=-1, error_score="raise",
     )
 
     return {

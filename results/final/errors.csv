@@ -1,0 +1,608 @@
+Species1,Family1,Trophic.Niche,MLP,Majority,LogReg11
+Anhima cornuta,Anhimidae,Herbivore aquatic,Omnivore,Invertivore,Vertivore
+Chauna chavaria,Anhimidae,Herbivore aquatic,Vertivore,Invertivore,Vertivore
+Chauna torquata,Anhimidae,Herbivore aquatic,Omnivore,Invertivore,Vertivore
+Aegotheles insignis,Aegothelidae,Invertivore,Frugivore,Invertivore,Invertivore
+Aegotheles wallacii,Aegothelidae,Invertivore,Frugivore,Invertivore,Invertivore
+Aethia cristatella,Alcidae,Aquatic predator,Vertivore,Invertivore,Omnivore
+Aethia psittacula,Alcidae,Aquatic predator,Vertivore,Invertivore,Omnivore
+Aethia pusilla,Alcidae,Aquatic predator,Herbivore terrestrial,Invertivore,Omnivore
+Aethia pygmaea,Alcidae,Aquatic predator,Vertivore,Invertivore,Omnivore
+Alca torda,Alcidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Alle alle,Alcidae,Aquatic predator,Omnivore,Invertivore,Herbivore aquatic
+Fratercula corniculata,Alcidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Pluvianus aegyptius,Pluvianidae,Aquatic predator,Omnivore,Invertivore,Omnivore
+Colius castanotus,Coliidae,Frugivore,Omnivore,Invertivore,Granivore
+Colius colius,Coliidae,Frugivore,Granivore,Invertivore,Granivore
+Colius leucocephalus,Coliidae,Frugivore,Omnivore,Invertivore,Granivore
+Colius striatus,Coliidae,Frugivore,Omnivore,Invertivore,Granivore
+Urocolius indicus,Coliidae,Frugivore,Granivore,Invertivore,Granivore
+Urocolius macrourus,Coliidae,Frugivore,Omnivore,Invertivore,Invertivore
+Baryphthengus martii,Momotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Momotus bahamensis,Momotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Momotus coeruliceps,Momotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Momotus lessonii,Momotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Momotus momota,Momotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Momotus subrufescens,Momotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Caracara cheriway,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Caracara plancus,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Daptrius ater,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Falco amurensis,Falconidae,Invertivore,Vertivore,Invertivore,Invertivore
+Falco cenchroides,Falconidae,Invertivore,Vertivore,Invertivore,Vertivore
+Falco cuvierii,Falconidae,Omnivore,Vertivore,Invertivore,Invertivore
+Falco eleonorae,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Falco naumanni,Falconidae,Invertivore,Vertivore,Invertivore,Invertivore
+Falco newtoni,Falconidae,Invertivore,Vertivore,Invertivore,Vertivore
+Falco rupicoloides,Falconidae,Invertivore,Vertivore,Invertivore,Vertivore
+Falco sparverius,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Falco subbuteo,Falconidae,Invertivore,Vertivore,Invertivore,Vertivore
+Falco vespertinus,Falconidae,Invertivore,Vertivore,Invertivore,Invertivore
+Ibycter americanus,Falconidae,Invertivore,Vertivore,Invertivore,Invertivore
+Micrastur mintoni,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Micrastur plumbeus,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Microhierax caerulescens,Falconidae,Invertivore,Granivore,Invertivore,Granivore
+Microhierax erythrogenys,Falconidae,Invertivore,Omnivore,Invertivore,Granivore
+Microhierax fringillarius,Falconidae,Invertivore,Granivore,Invertivore,Granivore
+Microhierax latifrons,Falconidae,Invertivore,Omnivore,Invertivore,Omnivore
+Microhierax melanoleucos,Falconidae,Invertivore,Omnivore,Invertivore,Granivore
+Milvago chimachima,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Phalcoboenus albogularis,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Phalcoboenus carunculatus,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Phalcoboenus chimango,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Phalcoboenus megalopterus,Falconidae,Omnivore,Vertivore,Invertivore,Vertivore
+Guttera pucherani,Numididae,Omnivore,Herbivore terrestrial,Invertivore,Herbivore terrestrial
+Numida meleagris,Numididae,Omnivore,Herbivore terrestrial,Invertivore,Herbivore terrestrial
+Callipepla californica,Odontophoridae,Omnivore,Granivore,Invertivore,Granivore
+Callipepla douglasii,Odontophoridae,Omnivore,Herbivore terrestrial,Invertivore,Granivore
+Callipepla gambelii,Odontophoridae,Omnivore,Granivore,Invertivore,Granivore
+Callipepla squamata,Odontophoridae,Omnivore,Granivore,Invertivore,Granivore
+Colinus leucopogon,Odontophoridae,Omnivore,Vertivore,Invertivore,Granivore
+Colinus virginianus,Odontophoridae,Omnivore,Vertivore,Invertivore,Granivore
+Cyrtonyx montezumae,Odontophoridae,Omnivore,Herbivore terrestrial,Invertivore,Herbivore terrestrial
+Cyrtonyx ocellatus,Odontophoridae,Omnivore,Vertivore,Invertivore,Granivore
+Cyrtonyx sallei,Odontophoridae,Omnivore,Vertivore,Invertivore,Omnivore
+Dendrortyx leucophrys,Odontophoridae,Omnivore,Vertivore,Invertivore,Herbivore terrestrial
+Odontophorus guttatus,Odontophoridae,Omnivore,Vertivore,Invertivore,Omnivore
+Oreortyx pictus,Odontophoridae,Omnivore,Herbivore terrestrial,Invertivore,Herbivore terrestrial
+Philortyx fasciatus,Odontophoridae,Omnivore,Vertivore,Invertivore,Granivore
+Ptilopachus nahani,Odontophoridae,Omnivore,Granivore,Invertivore,Omnivore
+Ptilopachus petrosus,Odontophoridae,Omnivore,Granivore,Invertivore,Omnivore
+Rhynchortyx cinctus,Odontophoridae,Omnivore,Vertivore,Invertivore,Herbivore terrestrial
+Anthropoides paradiseus,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Antigone antigone,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Antigone canadensis,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Antigone rubicunda,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Antigone vipio,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Bugeranus carunculatus,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Grus americana,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Grus grus,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Grus japonensis,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Grus monacha,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Grus nigricollis,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Leucogeranus leucogeranus,Gruidae,Omnivore,Aquatic predator,Invertivore,Aquatic predator
+Opisthocomus hoazin,Opisthocomidae,Herbivore terrestrial,Frugivore,Invertivore,Frugivore
+Artamus cinereus,Artamidae,Invertivore,Omnivore,Invertivore,Invertivore
+Artamus cyanopterus,Artamidae,Invertivore,Omnivore,Invertivore,Invertivore
+Artamus fuscus,Artamidae,Invertivore,Omnivore,Invertivore,Invertivore
+Artamus insignis,Artamidae,Invertivore,Omnivore,Invertivore,Invertivore
+Artamus maximus,Artamidae,Invertivore,Omnivore,Invertivore,Invertivore
+Cracticus argenteus,Artamidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cracticus cassicus,Artamidae,Invertivore,Frugivore,Invertivore,Invertivore
+Cracticus louisiadensis,Artamidae,Invertivore,Frugivore,Invertivore,Invertivore
+Cracticus torquatus,Artamidae,Omnivore,Invertivore,Invertivore,Invertivore
+Gymnorhina tibicen,Artamidae,Invertivore,Omnivore,Invertivore,Invertivore
+Melloria quoyi,Artamidae,Omnivore,Frugivore,Invertivore,Invertivore
+Rhynchophanes mccownii,Calcariidae,Granivore,Omnivore,Invertivore,Granivore
+Aphelocoma californica,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Aphelocoma coerulescens,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Aphelocoma ultramarina,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Aphelocoma unicolor,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Aphelocoma wollweberi,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cissa chinensis,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cissa hypoleuca,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Corvus fuscicapillus,Corvidae,Frugivore,Omnivore,Invertivore,Omnivore
+Corvus tristis,Corvidae,Frugivore,Omnivore,Invertivore,Invertivore
+Corvus typicus,Corvidae,Invertivore,Frugivore,Invertivore,Invertivore
+Corvus unicolor,Corvidae,Omnivore,Frugivore,Invertivore,Invertivore
+Corvus validus,Corvidae,Frugivore,Omnivore,Invertivore,Invertivore
+Crypsirina cucullata,Corvidae,Invertivore,Frugivore,Invertivore,Frugivore
+Crypsirina temia,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocitta cristata,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocitta stelleri,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax beecheii,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax cayanus,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax coeruleus,Corvidae,Omnivore,Frugivore,Invertivore,Invertivore
+Cyanocorax colliei,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax cristatellus,Corvidae,Omnivore,Frugivore,Invertivore,Invertivore
+Cyanocorax cyanomelas,Corvidae,Omnivore,Frugivore,Invertivore,Invertivore
+Cyanocorax cyanopogon,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax dickeyi,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax formosus,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax hafferi,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax heilprini,Corvidae,Omnivore,Frugivore,Invertivore,Invertivore
+Cyanocorax morio,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax mystacalis,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax sanblasianus,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax violaceus,Corvidae,Omnivore,Frugivore,Invertivore,Invertivore
+Cyanocorax yncas,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanocorax yucatanicus,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanolyca argentigula,Corvidae,Omnivore,Frugivore,Invertivore,Invertivore
+Cyanolyca armillata,Corvidae,Invertivore,Frugivore,Invertivore,Invertivore
+Cyanolyca cucullata,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanolyca quindiuna,Corvidae,Invertivore,Frugivore,Invertivore,Invertivore
+Cyanopica cooki,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cyanopica cyanus,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Dendrocitta bayleii,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Dendrocitta cinerascens,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Dendrocitta formosae,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Dendrocitta frontalis,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Dendrocitta leucogastra,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Dendrocitta occipitalis,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Dendrocitta vagabunda,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Garrulus bispecularis,Corvidae,Omnivore,Frugivore,Invertivore,Invertivore
+Garrulus glandarius,Corvidae,Omnivore,Frugivore,Invertivore,Invertivore
+Garrulus lanceolatus,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Garrulus leucotis,Corvidae,Omnivore,Frugivore,Invertivore,Invertivore
+Garrulus lidthi,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Gymnorhinus cyanocephalus,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Nucifraga caryocatactes,Corvidae,Granivore,Frugivore,Invertivore,Invertivore
+Nucifraga columbiana,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Nucifraga hemispila,Corvidae,Granivore,Omnivore,Invertivore,Invertivore
+Nucifraga multipunctata,Corvidae,Granivore,Invertivore,Invertivore,Invertivore
+Perisoreus canadensis,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Perisoreus infaustus,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Perisoreus internigrans,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pica asirensis,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pica hudsonia,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pica mauritanica,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pica nutalli,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pica pica,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Platysmurus aterrimus,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Platysmurus leucopterus,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Podoces biddulphi,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Podoces hendersoni,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Podoces panderi,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Podoces pleskei,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Ptilostomus afer,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pyrrhocorax graculus,Corvidae,Invertivore,Omnivore,Invertivore,Invertivore
+Pyrrhocorax pyrrhocorax,Corvidae,Invertivore,Omnivore,Invertivore,Invertivore
+Urocissa caerulea,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Urocissa erythroryncha,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Urocissa flavirostris,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Urocissa ornata,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Urocissa whiteheadi,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Urocissa xanthomelana,Corvidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cephalopterus glabricollis,Cotingidae,Frugivore,Omnivore,Invertivore,Invertivore
+Cephalopterus ornatus,Cotingidae,Omnivore,Frugivore,Invertivore,Invertivore
+Lipaugus ater,Cotingidae,Frugivore,Invertivore,Invertivore,Invertivore
+Lipaugus conditus,Cotingidae,Frugivore,Invertivore,Invertivore,Invertivore
+Lipaugus fuscocinereus,Cotingidae,Frugivore,Invertivore,Invertivore,Invertivore
+Lipaugus lanioides,Cotingidae,Frugivore,Invertivore,Invertivore,Invertivore
+Lipaugus streptophorus,Cotingidae,Frugivore,Invertivore,Invertivore,Invertivore
+Lipaugus unirufus,Cotingidae,Frugivore,Invertivore,Invertivore,Invertivore
+Lipaugus uropygialis,Cotingidae,Frugivore,Invertivore,Invertivore,Invertivore
+Lipaugus vociferans,Cotingidae,Frugivore,Invertivore,Invertivore,Invertivore
+Lipaugus weberi,Cotingidae,Frugivore,Invertivore,Invertivore,Invertivore
+Phibalura boliviana,Cotingidae,Frugivore,Invertivore,Invertivore,Granivore
+Phibalura flavirostris,Cotingidae,Frugivore,Invertivore,Invertivore,Invertivore
+Phytotoma raimondii,Cotingidae,Herbivore terrestrial,Omnivore,Invertivore,Invertivore
+Phytotoma rara,Cotingidae,Herbivore terrestrial,Frugivore,Invertivore,Invertivore
+Phytotoma rutila,Cotingidae,Herbivore terrestrial,Frugivore,Invertivore,Invertivore
+Querula purpurata,Cotingidae,Frugivore,Invertivore,Invertivore,Invertivore
+Snowornis cryptolophus,Cotingidae,Omnivore,Invertivore,Invertivore,Invertivore
+Snowornis subalaris,Cotingidae,Omnivore,Frugivore,Invertivore,Frugivore
+Clytospiza monteiri,Estrildidae,Omnivore,Granivore,Invertivore,Invertivore
+Erythrura cyaneovirens,Estrildidae,Frugivore,Granivore,Invertivore,Omnivore
+Erythrura kleinschmidti,Estrildidae,Invertivore,Granivore,Invertivore,Omnivore
+Erythrura papuana,Estrildidae,Omnivore,Granivore,Invertivore,Omnivore
+Erythrura pealii,Estrildidae,Frugivore,Granivore,Invertivore,Invertivore
+Erythrura psittacea,Estrildidae,Omnivore,Granivore,Invertivore,Invertivore
+Granatina granatina,Estrildidae,Omnivore,Granivore,Invertivore,Invertivore
+Lagonosticta sanguinodorsalis,Estrildidae,Granivore,Invertivore,Invertivore,Invertivore
+Lagonosticta umbrinodorsalis,Estrildidae,Granivore,Invertivore,Invertivore,Invertivore
+Lagonosticta virata,Estrildidae,Granivore,Invertivore,Invertivore,Invertivore
+Mandingoa nitidula,Estrildidae,Granivore,Frugivore,Invertivore,Invertivore
+Nesocharis shelleyi,Estrildidae,Omnivore,Frugivore,Invertivore,Invertivore
+Nigrita bicolor,Estrildidae,Omnivore,Frugivore,Invertivore,Invertivore
+Nigrita canicapillus,Estrildidae,Invertivore,Frugivore,Invertivore,Invertivore
+Nigrita luteifrons,Estrildidae,Invertivore,Frugivore,Invertivore,Invertivore
+Pytilia afra,Estrildidae,Granivore,Frugivore,Invertivore,Invertivore
+Pytilia hypogrammica,Estrildidae,Granivore,Frugivore,Invertivore,Invertivore
+Pytilia lineata,Estrildidae,Omnivore,Frugivore,Invertivore,Invertivore
+Pytilia phoenicoptera,Estrildidae,Granivore,Frugivore,Invertivore,Invertivore
+Spermophaga haematina,Estrildidae,Omnivore,Granivore,Invertivore,Invertivore
+Hylocitrea bonensis,Hylocitreidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hylocitrea bonthaina,Hylocitreidae,Frugivore,Invertivore,Invertivore,Invertivore
+Agelaioides badius,Icteridae,Omnivore,Invertivore,Invertivore,Omnivore
+Agelaioides fringillarius,Icteridae,Omnivore,Invertivore,Invertivore,Omnivore
+Agelaius assimilis,Icteridae,Omnivore,Invertivore,Invertivore,Omnivore
+Agelaius humeralis,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Agelaius phoeniceus,Icteridae,Granivore,Invertivore,Invertivore,Omnivore
+Agelaius tricolor,Icteridae,Invertivore,Omnivore,Invertivore,Omnivore
+Agelasticus cyanopus,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Cacicus cela,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Cacicus chrysopterus,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Cacicus flavicrissus,Icteridae,Omnivore,Invertivore,Invertivore,Omnivore
+Cacicus koepckeae,Icteridae,Nectarivore,Invertivore,Invertivore,Invertivore
+Cacicus latirostris,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Cacicus oseryi,Icteridae,Omnivore,Frugivore,Invertivore,Invertivore
+Chrysomus icterocephalus,Icteridae,Granivore,Invertivore,Invertivore,Invertivore
+Chrysomus ruficapillus,Icteridae,Granivore,Invertivore,Invertivore,Invertivore
+Curaeus curaeus,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Dives dives,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Dives warczewiczi,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Dolichonyx oryzivorus,Icteridae,Granivore,Omnivore,Invertivore,Omnivore
+Gnorimopsar chopi,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Gymnomystax mexicanus,Icteridae,Omnivore,Invertivore,Invertivore,Omnivore
+Hypopyrrhus pyrohypogaster,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus auratus,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus auricapillus,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus bonana,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus chrysater,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus croconotus,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus cucullatus,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus dominicensis,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus graceannae,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus graduacauda,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus gularis,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus icterus,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus jamacaii,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus laudabilis,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus leucopteryx,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus maculialatus,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus melanopsis,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus nigrogularis,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus northropi,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus portoricensis,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Icterus prosthemelas,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Lampropsar tanagrinus,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Leistes bellicosus,Icteridae,Omnivore,Invertivore,Invertivore,Omnivore
+Leistes defilippii,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Leistes loyca,Icteridae,Omnivore,Invertivore,Invertivore,Omnivore
+Macroagelaius imthurni,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Molothrus aeneus,Icteridae,Granivore,Omnivore,Invertivore,Omnivore
+Molothrus armenti,Icteridae,Invertivore,Omnivore,Invertivore,Omnivore
+Molothrus ater,Icteridae,Invertivore,Omnivore,Invertivore,Omnivore
+Molothrus bonariensis,Icteridae,Invertivore,Omnivore,Invertivore,Invertivore
+Molothrus rufoaxillaris,Icteridae,Invertivore,Omnivore,Invertivore,Omnivore
+Psarocolius viridis,Icteridae,Invertivore,Omnivore,Invertivore,Omnivore
+Pseudoleistes guirahuro,Icteridae,Omnivore,Invertivore,Invertivore,Omnivore
+Pseudoleistes virescens,Icteridae,Omnivore,Invertivore,Invertivore,Omnivore
+Ptiloxena atroviolacea,Icteridae,Omnivore,Invertivore,Invertivore,Omnivore
+Quiscalus lugubris,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Quiscalus major,Icteridae,Omnivore,Invertivore,Invertivore,Omnivore
+Quiscalus nicaraguensis,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Quiscalus niger,Icteridae,Omnivore,Invertivore,Invertivore,Invertivore
+Sturnella magna,Icteridae,Invertivore,Omnivore,Invertivore,Omnivore
+Xanthocephalus xanthocephalus,Icteridae,Granivore,Invertivore,Invertivore,Invertivore
+Xanthopsar flavus,Icteridae,Invertivore,Omnivore,Invertivore,Omnivore
+Allenia fusca,Mimidae,Omnivore,Frugivore,Invertivore,Invertivore
+Melanotis caerulescens,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Mimus graysoni,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Mimus gundlachii,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Mimus longicaudatus,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Mimus macdonaldi,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Mimus parvulus,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Mimus polyglottos,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Mimus saturninus,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Mimus thenca,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Mimus trifasciatus,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Toxostoma bendirei,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Toxostoma rufum,Mimidae,Omnivore,Invertivore,Invertivore,Invertivore
+Neodrepanis coruscans,Philepittidae,Nectarivore,Omnivore,Invertivore,Nectarivore
+Neodrepanis hypoxantha,Philepittidae,Nectarivore,Omnivore,Invertivore,Nectarivore
+Philepitta castanea,Philepittidae,Frugivore,Invertivore,Invertivore,Invertivore
+Phylloscopus suaramerdu,Phylloscopidae,Invertivore,Nectarivore,Invertivore,Invertivore
+Hydrornis caeruleus,Pittidae,Invertivore,Frugivore,Invertivore,Omnivore
+Pitta megarhyncha,Pittidae,Invertivore,Frugivore,Invertivore,Omnivore
+Pitta moluccensis,Pittidae,Invertivore,Omnivore,Invertivore,Omnivore
+Pitta nympha,Pittidae,Invertivore,Omnivore,Invertivore,Omnivore
+Promerops cafer,Promeropidae,Nectarivore,Invertivore,Invertivore,Invertivore
+Promerops gurneyi,Promeropidae,Nectarivore,Invertivore,Invertivore,Invertivore
+Acritillas indica,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Alcurus striatus,Pycnonotidae,Omnivore,Frugivore,Invertivore,Invertivore
+Alophoixus bres,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Alophoixus flaveolus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Alophoixus frater,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Alophoixus griseiceps,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Alophoixus ochraceus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Alophoixus pallidus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Alophoixus phaeocephalus,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Alophoixus ruficrissus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Alophoixus tephrogenys,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Andropadus importunus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Arizelocichla chlorigula,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Arizelocichla fusciceps,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Arizelocichla milanjensis,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Arizelocichla montana,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Arizelocichla neumanni,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Arizelocichla nigriceps,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Arizelocichla striifacies,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Arizelocichla tephrolaema,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Atimastillas flavicollis,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Atimastillas flavigula,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Baeopogon indicator,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Brachypodius atriceps,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Brachypodius fuscoflavescens,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Brachypodius priocephalus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Calyptocichla serinus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Chlorocichla falkensteini,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Chlorocichla flaviventris,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Chlorocichla laetissima,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Chlorocichla prigoginei,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Chlorocichla simplex,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Euptilotus eutilotus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Eurillas ansorgei,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Eurillas curvirostris,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Eurillas gracilis,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Eurillas latirostris,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Eurillas virens,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hemixos castanonotus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hemixos cinereus,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Hemixos connectens,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Hemixos flavala,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Hemixos leucogrammicus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes affinis,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes amaurotis,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes aureus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes borbonicus,Pycnonotidae,Frugivore,Omnivore,Invertivore,Invertivore
+Hypsipetes catarmanensis,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes chloris,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes everetti,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes ganeesa,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes harterti,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes haynaldi,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes leucocephalus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes longirostris,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes lucasi,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes madagascariensis,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Hypsipetes moheliensis,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes mysticalis,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes olivaceus,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Hypsipetes parvirostris,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes philippinus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes platenae,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes rufigularis,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes siquijorensis,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Hypsipetes thompsoni,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Iole charlottae,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Iole finschii,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Iole palawanensis,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Iole propinqua,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Iole viridescens,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Ixidia cyaniventris,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Ixidia erythropthalmos,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Ixidia squamata,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Ixonotus guttatus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Ixos malaccensis,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Ixos mcclellandii,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Ixos nicobariensis,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Ixos sumatranus,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Ixos virescens,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Microtarsus melanoleucos,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Poliolophus urostictus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus aurigaster,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus barbatus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus bimaculatus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus blanfordi,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus brunneus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus cafer,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus capensis,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus cinereifrons,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus davisoni,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus finlaysoni,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus flavescens,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus goiavier,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus jocosus,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus leucogenys,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus leucops,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus leucotis,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus luteolus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus nieuwenhuisii,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus nigricans,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus penicillatus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus plumosus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus pseudosimplex,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus simplex,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus snouckaerti,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus taivanus,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Pycnonotus tympanistrigus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus xantholaemus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus xanthopygos,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus xanthorrhous,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Pycnonotus zeylanicus,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Rubigula dispar,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Rubigula flaviventris,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Rubigula gularis,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Rubigula melanictera,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Rubigula montis,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Setornis criniger,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Spizixos canifrons,Pycnonotidae,Omnivore,Frugivore,Invertivore,Granivore
+Spizixos semitorques,Pycnonotidae,Omnivore,Frugivore,Invertivore,Invertivore
+Stelgidillas gracilirostris,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Thescelocichla leucopleura,Pycnonotidae,Frugivore,Invertivore,Invertivore,Invertivore
+Tricholestes criniger,Pycnonotidae,Omnivore,Invertivore,Invertivore,Invertivore
+Anthoscopus flavifrons,Remizidae,Invertivore,Omnivore,Invertivore,Invertivore
+Sapayoa aenigma,Sapayoidae,Omnivore,Invertivore,Invertivore,Invertivore
+Cichlopsis chubbi,Turdidae,Invertivore,Frugivore,Invertivore,Invertivore
+Cichlopsis gularis,Turdidae,Invertivore,Frugivore,Invertivore,Invertivore
+Cichlopsis leucogenys,Turdidae,Invertivore,Frugivore,Invertivore,Invertivore
+Cichlopsis peruviana,Turdidae,Invertivore,Frugivore,Invertivore,Invertivore
+Geokichla camaronensis,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Geokichla cinerea,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Geokichla guttata,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Geokichla interpres,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Geokichla mendeni,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Geokichla oberlaenderi,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Geokichla piaggiae,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Geokichla sibirica,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Myadestes coloratus,Turdidae,Frugivore,Invertivore,Invertivore,Invertivore
+Myadestes elisabeth,Turdidae,Frugivore,Invertivore,Invertivore,Invertivore
+Myadestes genibarbis,Turdidae,Frugivore,Invertivore,Invertivore,Invertivore
+Myadestes lanaiensis,Turdidae,Frugivore,Invertivore,Invertivore,Invertivore
+Myadestes occidentalis,Turdidae,Frugivore,Invertivore,Invertivore,Invertivore
+Myadestes palmeri,Turdidae,Frugivore,Invertivore,Invertivore,Invertivore
+Myadestes townsendi,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Neocossyphus rufus,Turdidae,Invertivore,Frugivore,Invertivore,Invertivore
+Ridgwayia pinicola,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Sialia mexicana,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus abyssinicus,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus albicollis,Turdidae,Invertivore,Frugivore,Invertivore,Invertivore
+Turdus albocinctus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus amaurochalinus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus anthracinus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus ardosiaceus,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus arthuri,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus assimilis,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus atrogularis,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Turdus bewsheri,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus boulboul,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus cardis,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus chrysolaus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus confinis,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus dissimilis,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus eremita,Turdidae,Omnivore,Invertivore,Invertivore,Omnivore
+Turdus eunomus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus fulviventris,Turdidae,Frugivore,Invertivore,Invertivore,Invertivore
+Turdus fumigatus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus grayi,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus haplochrous,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus hauxwelli,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus hortulorum,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus ignobilis,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus iliacus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus infuscatus,Turdidae,Invertivore,Frugivore,Invertivore,Invertivore
+Turdus kessleri,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus lawrencii,Turdidae,Omnivore,Frugivore,Invertivore,Invertivore
+Turdus leucomelas,Turdidae,Frugivore,Invertivore,Invertivore,Invertivore
+Turdus libonyana,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus maculirostris,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus maranonicus,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus migratorius,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus naumanni,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus nigrescens,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus obscurus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus olivaceofuscus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus pallidus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus pelios,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus philomelos,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus pilaris,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus plumbeus,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus reevei,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus roehli,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus rubripes,Turdidae,Omnivore,Invertivore,Invertivore,Invertivore
+Turdus rubrocanus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus ruficollis,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus rufopalliatus,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Turdus unicolor,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Zoothera andromedae,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Zoothera atrigena,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Zoothera aurea,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Zoothera dauma,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Zoothera everetti,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Zoothera griseiceps,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Zoothera heinei,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Zoothera lunulata,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Zoothera major,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Zoothera mollissima,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Zoothera salimalii,Turdidae,Invertivore,Omnivore,Invertivore,Invertivore
+Zoothera talaseae,Turdidae,Invertivore,Omnivore,Invertivore,Omnivore
+Agriornis albicauda,Tyrannidae,Vertivore,Invertivore,Invertivore,Invertivore
+Agriornis lividus,Tyrannidae,Vertivore,Omnivore,Invertivore,Invertivore
+Agriornis micropterus,Tyrannidae,Vertivore,Omnivore,Invertivore,Invertivore
+Agriornis montanus,Tyrannidae,Omnivore,Invertivore,Invertivore,Invertivore
+Agriornis murinus,Tyrannidae,Vertivore,Invertivore,Invertivore,Invertivore
+Calyptura cristata,Tyrannidae,Omnivore,Invertivore,Invertivore,Invertivore
+Elaenia brachyptera,Tyrannidae,Omnivore,Invertivore,Invertivore,Invertivore
+Elaenia chiriquensis,Tyrannidae,Omnivore,Invertivore,Invertivore,Invertivore
+Elaenia frantzii,Tyrannidae,Frugivore,Invertivore,Invertivore,Invertivore
+Legatus leucophaius,Tyrannidae,Frugivore,Invertivore,Invertivore,Invertivore
+Mionectes galbinus,Tyrannidae,Frugivore,Invertivore,Invertivore,Invertivore
+Mionectes oleagineus,Tyrannidae,Frugivore,Invertivore,Invertivore,Invertivore
+Mionectes olivaceus,Tyrannidae,Frugivore,Invertivore,Invertivore,Invertivore
+Myiarchus validus,Tyrannidae,Omnivore,Invertivore,Invertivore,Invertivore
+Myiodynastes hemichrysus,Tyrannidae,Omnivore,Invertivore,Invertivore,Invertivore
+Myiodynastes luteiventris,Tyrannidae,Omnivore,Invertivore,Invertivore,Invertivore
+Ornithion brunneicapillus,Tyrannidae,Invertivore,Frugivore,Invertivore,Invertivore
+Ornithion inerme,Tyrannidae,Invertivore,Frugivore,Invertivore,Invertivore
+Ornithion semiflavum,Tyrannidae,Invertivore,Frugivore,Invertivore,Invertivore
+Piprites chloris,Tyrannidae,Invertivore,Frugivore,Invertivore,Invertivore
+Piprites griseiceps,Tyrannidae,Omnivore,Frugivore,Invertivore,Invertivore
+Piprites pileata,Tyrannidae,Frugivore,Granivore,Invertivore,Invertivore
+Pitangus sulphuratus,Tyrannidae,Omnivore,Invertivore,Invertivore,Invertivore
+Tachuris rubrigastra,Tyrannidae,Invertivore,Nectarivore,Invertivore,Invertivore
+Tyrannulus elatus,Tyrannidae,Invertivore,Frugivore,Invertivore,Invertivore
+Tyrannus dominicensis,Tyrannidae,Omnivore,Invertivore,Invertivore,Invertivore
+Zimmerius chicomendesi,Tyrannidae,Frugivore,Invertivore,Invertivore,Invertivore
+Zimmerius cinereicapilla,Tyrannidae,Invertivore,Frugivore,Invertivore,Invertivore
+Zimmerius parvus,Tyrannidae,Invertivore,Frugivore,Invertivore,Invertivore
+Zimmerius villarejoi,Tyrannidae,Frugivore,Invertivore,Invertivore,Invertivore
+Cyclarhis gujanensis,Vireonidae,Invertivore,Omnivore,Invertivore,Omnivore
+Pteruthius aenobarbus,Vireonidae,Invertivore,Frugivore,Invertivore,Invertivore
+Pteruthius aeralatus,Vireonidae,Invertivore,Frugivore,Invertivore,Invertivore
+Pteruthius flaviscapis,Vireonidae,Invertivore,Frugivore,Invertivore,Omnivore
+Pteruthius melanotis,Vireonidae,Invertivore,Frugivore,Invertivore,Invertivore
+Pteruthius xanthochlorus,Vireonidae,Invertivore,Frugivore,Invertivore,Invertivore
+Vireo osburni,Vireonidae,Omnivore,Invertivore,Invertivore,Invertivore
+Psilopogon malabaricus,Megalaimidae,Frugivore,Granivore,Invertivore,Omnivore
+Psilopogon rubricapillus,Megalaimidae,Frugivore,Granivore,Invertivore,Omnivore
+Diomedea amsterdamensis,Diomedeidae,Aquatic predator,Omnivore,Invertivore,Scavenger
+Diomedea dabbenena,Diomedeidae,Aquatic predator,Omnivore,Invertivore,Scavenger
+Diomedea epomophora,Diomedeidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Thalassarche carteri,Diomedeidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Thalassarche eremita,Diomedeidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Thalassarche steadi,Diomedeidae,Aquatic predator,Omnivore,Invertivore,Scavenger
+Bulweria fallax,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Daption capense,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Fulmarus glacialis,Procellariidae,Aquatic predator,Omnivore,Invertivore,Omnivore
+Pachyptila belcheri,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Pachyptila crassirostris,Procellariidae,Aquatic predator,Omnivore,Invertivore,Invertivore
+Pachyptila desolata,Procellariidae,Aquatic predator,Omnivore,Invertivore,Invertivore
+Pachyptila macgillivrayi,Procellariidae,Aquatic predator,Herbivore aquatic,Invertivore,Invertivore
+Pachyptila salvini,Procellariidae,Aquatic predator,Herbivore aquatic,Invertivore,Invertivore
+Pachyptila turtur,Procellariidae,Aquatic predator,Omnivore,Invertivore,Invertivore
+Pagodroma nivea,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Pelecanoides georgicus,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Procellaria parkinsoni,Procellariidae,Aquatic predator,Herbivore aquatic,Invertivore,Aquatic predator
+Pseudobulweria aterrima,Procellariidae,Aquatic predator,Omnivore,Invertivore,Omnivore
+Pseudobulweria becki,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Pterodroma atrata,Procellariidae,Aquatic predator,Omnivore,Invertivore,Omnivore
+Pterodroma baraui,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Pterodroma caribbaea,Procellariidae,Aquatic predator,Omnivore,Invertivore,Omnivore
+Pterodroma cookii,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Pterodroma heraldica,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Pterodroma hypoleuca,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Pterodroma magentae,Procellariidae,Aquatic predator,Omnivore,Invertivore,Omnivore
+Pterodroma nigripennis,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Pterodroma pycrofti,Procellariidae,Aquatic predator,Omnivore,Invertivore,Aquatic predator
+Puffinus bryani,Procellariidae,Aquatic predator,Omnivore,Invertivore,Omnivore
+Puffinus heinrothi,Procellariidae,Aquatic predator,Invertivore,Invertivore,Invertivore
+Struthio camelus,Struthionidae,Omnivore,Herbivore terrestrial,Invertivore,Herbivore terrestrial
+Struthio molybdophanes,Struthionidae,Omnivore,Herbivore terrestrial,Invertivore,Herbivore terrestrial
+Apalharpactes mackloti,Trogonidae,Invertivore,Omnivore,Invertivore,Frugivore
+Apalharpactes reinwardtii,Trogonidae,Invertivore,Omnivore,Invertivore,Frugivore
+Apaloderma aequatoriale,Trogonidae,Invertivore,Omnivore,Invertivore,Frugivore
+Apaloderma narina,Trogonidae,Invertivore,Omnivore,Invertivore,Invertivore
+Harpactes erythrocephalus,Trogonidae,Invertivore,Omnivore,Invertivore,Frugivore
+Harpactes fasciatus,Trogonidae,Invertivore,Omnivore,Invertivore,Frugivore
+Harpactes kasumba,Trogonidae,Invertivore,Omnivore,Invertivore,Frugivore
+Harpactes orrhophaeus,Trogonidae,Invertivore,Frugivore,Invertivore,Frugivore
+Pharomachrus antisianus,Trogonidae,Frugivore,Invertivore,Invertivore,Frugivore
+Pharomachrus auriceps,Trogonidae,Frugivore,Invertivore,Invertivore,Frugivore
+Pharomachrus fulgidus,Trogonidae,Frugivore,Invertivore,Invertivore,Frugivore
+Pharomachrus mocinno,Trogonidae,Frugivore,Invertivore,Invertivore,Frugivore
+Priotelus temnurus,Trogonidae,Frugivore,Omnivore,Invertivore,Invertivore
+Temnotrogon roseigaster,Trogonidae,Invertivore,Omnivore,Invertivore,Frugivore
+Trogon aurantius,Trogonidae,Invertivore,Omnivore,Invertivore,Frugivore
+Trogon bairdii,Trogonidae,Frugivore,Invertivore,Invertivore,Frugivore
+Trogon chionurus,Trogonidae,Frugivore,Invertivore,Invertivore,Frugivore
+Trogon clathratus,Trogonidae,Frugivore,Omnivore,Invertivore,Frugivore
+Trogon collaris,Trogonidae,Invertivore,Omnivore,Invertivore,Frugivore
+Trogon comptus,Trogonidae,Omnivore,Frugivore,Invertivore,Frugivore
+Trogon elegans,Trogonidae,Omnivore,Invertivore,Invertivore,Frugivore
+Trogon massena,Trogonidae,Frugivore,Invertivore,Invertivore,Frugivore
+Trogon mesurus,Trogonidae,Frugivore,Invertivore,Invertivore,Frugivore
+Trogon personatus,Trogonidae,Omnivore,Invertivore,Invertivore,Frugivore
+Trogon surrucura,Trogonidae,Invertivore,Omnivore,Invertivore,Frugivore
+Trogon violaceus,Trogonidae,Frugivore,Invertivore,Invertivore,Frugivore
+Trogon viridis,Trogonidae,Frugivore,Invertivore,Invertivore,Frugivore

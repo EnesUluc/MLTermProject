@@ -2,8 +2,8 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.model_selection import StratifiedGroupKFold, cross_val_predict
-from sklearn.neural_network import MLPClassifier
-from sklearn.metrics import confusion_matrix, classification_report
+from features_and_pipelines import NicheMLP as MLPClassifier
+from sklearn.metrics import confusion_matrix, classification_report, f1_score
 
 from data_utils import (
     RANDOM_STATE,
@@ -55,11 +55,26 @@ y_pred = cross_val_predict(pipe, X, y, cv=sgkf, groups=groups, n_jobs=-1)
 
 classes = sorted(y.unique())
 cm = confusion_matrix(y, y_pred, labels=classes)
+tables = fig_dir.parent / "tables"
+tables.mkdir(exist_ok=True, parents=True)
+pd.DataFrame(cm, index=classes, columns=classes).to_csv(tables/"oof_confusion.csv")
+folds = []
+for fold, (fit, val) in enumerate(sgkf.split(X, y, groups)):
+    if set(groups.iloc[fit]) & set(groups.iloc[val]):
+        raise ValueError("Family overlap in grouped CV")
+    actual, predicted = y.iloc[val], y_pred[val]
+    folds.append(dict(fold=fold, species=len(val), families=groups.iloc[val].nunique(),
+                      observed_classes=actual.nunique(), scored_classes=len(set(actual)|set(predicted)),
+                      macro_f1=f1_score(actual, predicted, average="macro", zero_division=0),
+                      weighted_f1=f1_score(actual, predicted, average="weighted", zero_division=0),
+                      accuracy=(actual==predicted).mean()))
+pd.DataFrame(folds).to_csv(tables/"mlp_grouped_folds.csv", index=False)
 cm_norm = cm.astype('float') / cm.sum(axis=1)[:, np.newaxis]
 
 report = classification_report(y, y_pred, output_dict=True)
 class_f1s = {c: report[c]['f1-score'] for c in classes}
 class_counts = {c: int(report[c]['support']) for c in classes}
+pd.DataFrame({k:v for k,v in report.items() if isinstance(v, dict)}).T.to_csv(fig_dir.parent / "tables" / "mlp_oof.csv")
 
 fig, axes = plt.subplots(1, 2, figsize=(8.6, 3.6), constrained_layout=True)
 
@@ -101,7 +116,8 @@ for bar, f1 in zip(bars, f1_vals):
     axes[1].text(bar.get_width() + 0.02, bar.get_y() + bar.get_height()/2, f"{f1:.2f}",
                  va="center", ha="left", fontsize=6.5, fontweight="bold" if f1 > 0.4 else "normal")
 
-axes[1].axvline(0.3665, color="#b91c1c", linestyle=":", lw=1.2, label="Macro F1 (0.367)")
+pooled_f1 = np.mean(f1_vals)
+axes[1].axvline(pooled_f1, color="#b91c1c", linestyle=":", lw=1.2, label=f"Pooled F1 ({pooled_f1:.3f})")
 axes[1].legend(frameon=True, loc="lower right", fontsize=7)
 
 out_path = fig_dir / "fig7_mlp_class_error_analysis.png"

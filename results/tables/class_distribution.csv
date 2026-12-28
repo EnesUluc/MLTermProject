@@ -1,11 +1,11 @@
 Trophic_Niche,Count,Percentage,Unique_Families
-Invertivore,5311,48.29,156
-Omnivore,1921,17.47,100
-Frugivore,1202,10.93,55
-Aquatic predator,797,7.25,45
-Granivore,694,6.31,23
-Nectarivore,555,5.05,11
-Vertivore,319,2.9,10
-Herbivore terrestrial,95,0.86,8
-Herbivore aquatic,83,0.75,4
-Scavenger,22,0.2,2
+Invertivore,4248,47.43,126
+Omnivore,1536,17.15,81
+Frugivore,961,10.73,43
+Aquatic predator,637,7.11,37
+Granivore,555,6.2,19
+Nectarivore,550,6.14,8
+Vertivore,277,3.09,8
+Herbivore terrestrial,91,1.02,6
+Herbivore aquatic,80,0.89,3
+Scavenger,22,0.25,2

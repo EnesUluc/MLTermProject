@@ -16,8 +16,11 @@ def main() -> None:
     df_model, df_meta = load_clean_avonet()
 
     print("[STEP 2/3] Running dataset quality audit and generating 4 EDA figures...")
-    run_quality_audit(df_model, df_meta, tables_dir)
-    generate_eda_figures(df_model, fig_dir)
+    from split_and_baseline import create_family_holdout_split
+    train, _ = create_family_holdout_split(df_model)
+    meta = df_meta.set_index("Species1").loc[train["Species1"]].reset_index()
+    run_quality_audit(train, meta, tables_dir)
+    generate_eda_figures(train, fig_dir)
 
     print("[STEP 3/3] Running family-grouped holdout split and M2 baseline CV...")
     run_split_and_baseline()

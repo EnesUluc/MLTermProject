@@ -42,6 +42,12 @@ def create_family_holdout_split(
     overlap = train_fams.intersection(test_fams)
     assert len(overlap) == 0, f"Family leakage detected: {len(overlap)} shared families!"
 
+    from hashlib import sha256
+    identity = train_df[["Species1", GROUP_COL, TARGET_COL]].to_csv(index=False, lineterminator="\n")
+    if (overlap or len(test_df) != 2042 or test_df[GROUP_COL].nunique() != 52
+            or sha256(identity.encode()).hexdigest() !=
+            "2247dab51f106d6350f3b8bd2c1a9f62ecc90275051f47c7f568fc6d3d46548f"):
+        raise ValueError("Unexpected split. Check AVONET file and scikit-learn version.")
     return train_df, test_df
 
 
@@ -57,10 +63,10 @@ def build_linear_pipeline() -> Pipeline:
 def get_scoring_dict() -> dict:
     """Return task-appropriate multi-class evaluation scorers with safe zero_division."""
     return {
-        "macro_f1": make_scorer(f1_score, average="macro", zero_division=0),
-        "weighted_f1": make_scorer(f1_score, average="weighted", zero_division=0),
-        "macro_prec": make_scorer(precision_score, average="macro", zero_division=0),
-        "macro_rec": make_scorer(recall_score, average="macro", zero_division=0),
+        "macro_f1": make_scorer(f1_score, average="macro", pos_label=None, zero_division=0),
+        "weighted_f1": make_scorer(f1_score, average="weighted", pos_label=None, zero_division=0),
+        "macro_prec": make_scorer(precision_score, average="macro", pos_label=None, zero_division=0),
+        "macro_rec": make_scorer(recall_score, average="macro", pos_label=None, zero_division=0),
         "accuracy": make_scorer(accuracy_score),
     }
 
@@ -103,7 +109,7 @@ def evaluate_m2_baselines(train_df: pd.DataFrame, tables_dir) -> pd.DataFrame:
                 cv=cv_obj,
                 groups=grp,
                 scoring=scoring,
-                n_jobs=-1,
+                n_jobs=-1, error_score="raise",
             )
             row = {
                 "CV_Scheme": cv_name,

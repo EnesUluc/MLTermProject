@@ -32,3 +32,17 @@ def build_pipeline(model, add_ratios=False, use_scaling=True):
 
     steps.append(("clf", model))
     return Pipeline(steps)
+
+from sklearn.neural_network import MLPClassifier
+from sklearn.preprocessing import LabelEncoder
+
+
+class NicheMLP(MLPClassifier):
+    """Encode only the current fit's labels for sklearn 1.8 early stopping."""
+    def fit(self, X, y, sample_weight=None):
+        self.encoder_ = LabelEncoder()
+        encoded = self.encoder_.fit_transform(y)
+        return super().fit(X, encoded, sample_weight=sample_weight)
+
+    def predict(self, X):
+        return self.encoder_.inverse_transform(super().predict(X))

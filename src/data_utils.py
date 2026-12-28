@@ -66,6 +66,10 @@ def fetch_avonet_data(data_dir: Path | None = None) -> Path:
 def load_raw_avonet() -> pd.DataFrame:
     """Load the raw AVONET1_BirdLife.csv table (all 37 columns)."""
     csv_path = fetch_avonet_data()
+    from hashlib import sha256
+    expected = "04d61b64277da09fa4be7663d14c3ea81cf11d54d0987f412b4cc1b887e3abe3"
+    if sha256(csv_path.read_bytes()).hexdigest() != expected:
+        raise ValueError("Use the original Group 7 CSV without re-saving it.")
     return pd.read_csv(csv_path)
 
 

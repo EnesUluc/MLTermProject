@@ -11,7 +11,7 @@ from sklearn.model_selection import (
     StratifiedKFold,
     cross_validate,
 )
-from sklearn.neural_network import MLPClassifier
+from features_and_pipelines import NicheMLP as MLPClassifier
 from sklearn.tree import DecisionTreeClassifier
 
 from data_utils import (
@@ -49,7 +49,7 @@ def get_model_configs():
         },
         "RandomForest": {
             "estimator": RandomForestClassifier(
-                n_estimators=200, random_state=RANDOM_STATE, n_jobs=-1
+                n_estimators=200, random_state=RANDOM_STATE, n_jobs=1
             ),
             "param_grid": {
                 "clf__max_depth": [10, 20, None],
@@ -92,15 +92,15 @@ def evaluate_model(model_name, config, X, y, groups, cv_name, cv, scoring):
             groups=cv_groups,
             scoring=scoring,
             return_train_score=True,
-            n_jobs=-1,
+            n_jobs=-1, error_score="raise",
         )
     else:
         search = GridSearchCV(
             estimator=pipe,
             param_grid=param_grid,
-            scoring="f1_macro",
+            scoring=scoring["macro_f1"],
             cv=cv,
-            n_jobs=-1,
+            n_jobs=-1, error_score="raise",
             refit=True,
         )
         search.fit(X, y, groups=cv_groups)
@@ -114,7 +114,7 @@ def evaluate_model(model_name, config, X, y, groups, cv_name, cv, scoring):
             groups=cv_groups,
             scoring=scoring,
             return_train_score=True,
-            n_jobs=-1,
+            n_jobs=-1, error_score="raise",
         )
 
     return {

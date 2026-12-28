@@ -1,0 +1,11 @@
+,Aquatic predator,Frugivore,Granivore,Herbivore aquatic,Herbivore terrestrial,Invertivore,Nectarivore,Omnivore,Scavenger,Vertivore
+Aquatic predator,121,0,0,3,1,1,0,31,0,3
+Frugivore,0,103,7,0,0,120,0,11,0,0
+Granivore,0,5,122,0,0,8,0,4,0,0
+Herbivore aquatic,0,0,0,0,0,0,0,2,0,1
+Herbivore terrestrial,0,3,0,0,0,0,0,1,0,0
+Invertivore,0,32,3,0,0,937,2,81,0,8
+Nectarivore,0,0,0,0,0,3,0,2,0,0
+Omnivore,12,24,10,0,7,197,0,114,0,21
+Scavenger,0,0,0,0,0,0,0,0,0,0
+Vertivore,0,0,0,0,0,2,0,2,0,38

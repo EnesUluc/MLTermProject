@@ -1,0 +1,84 @@
+{
+  "baselines": [
+    "most frequent",
+    "M2 default logistic, 11 log-scaled standardized traits"
+  ],
+  "decision": "predict (argmax), no calibration",
+  "features": [
+    "Beak.Length_Culmen",
+    "Beak.Length_Nares",
+    "Beak.Width",
+    "Beak.Depth",
+    "Tarsus.Length",
+    "Wing.Length",
+    "Kipps.Distance",
+    "Secondary1",
+    "Hand-Wing.Index",
+    "Tail.Length",
+    "Mass"
+  ],
+  "labels": [
+    "Aquatic predator",
+    "Frugivore",
+    "Granivore",
+    "Herbivore aquatic",
+    "Herbivore terrestrial",
+    "Invertivore",
+    "Nectarivore",
+    "Omnivore",
+    "Scavenger",
+    "Vertivore"
+  ],
+  "metrics": [
+    "macro_f1",
+    "weighted_f1",
+    "accuracy"
+  ],
+  "mlp": {
+    "activation": "relu",
+    "alpha": 0.01,
+    "batch_size": "auto",
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "early_stopping": true,
+    "epsilon": 1e-08,
+    "hidden_layer_sizes": [
+      128,
+      64
+    ],
+    "learning_rate": "constant",
+    "learning_rate_init": 0.001,
+    "max_fun": 15000,
+    "max_iter": 500,
+    "momentum": 0.9,
+    "n_iter_no_change": 10,
+    "nesterovs_momentum": true,
+    "power_t": 0.5,
+    "random_state": 42,
+    "shuffle": true,
+    "solver": "adam",
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": false,
+    "warm_start": false
+  },
+  "pipeline": "11 traits + 3 beak ratios, log1p, StandardScaler",
+  "primary": "Macro F1 over nine supported classes, excluding Scavenger",
+  "sha256": {
+    "data/AVONET1_BirdLife.csv": "04d61b64277da09fa4be7663d14c3ea81cf11d54d0987f412b4cc1b887e3abe3",
+    "requirements.txt": "f300fec35b04525c451e51d593d149f20805553d0f7d91949192a731b9fbb4a5",
+    "src/audit_and_eda.py": "26bd3ea97db96a03843898035dadc20874a1e1df575acda089f4d10906284f80",
+    "src/data_utils.py": "54732ea75bb33872b86ddfec8c21666bdc486d5c55d4d63581c9886d72ce681b",
+    "src/develop.py": "67689defa5f4bfd172fccd8f2879522776445ac6362b9de2416ca7f057a4418b",
+    "src/features_and_pipelines.py": "5633545f41276e7f7ad4d9651c5bc4ceb1158e11da0d4c2d989e70430ad92677",
+    "src/final.py": "fc37a6f481aed87ec939c919e054847a5be5d56dfb55a21de545a604049c747a",
+    "src/m3_controlled_experiments.py": "f3c0399b8b820d05775f523bf23cff917870eba569f4a32e08c6fc5502e9367a",
+    "src/m3_mlp_error_analysis.py": "d4312590f5cc6de6de045f984fed58e23458842bb6b22a677ab0fcafb9727b29",
+    "src/m3_model_comparison.py": "b7be6b48cc9a23a7ec5d6a5762cfeed851a498f12c26ef7d1f191254038d768e",
+    "src/run_m2.py": "6d40dd070c5cffd6235408d6f56477abf1cea746db71a0fa9e0392c83a232c80",
+    "src/split_and_baseline.py": "d58ba333870ac52b3202dbcae3fe554fdda6d53e41c4b1ef0d2a104d33f4e028",
+    "src/test_protocol.py": "237236efb673915b6e1beef3dd256382af4875ec7be7a438e83d894aaa318373",
+    "src/verify.py": "48f1457754d8483365938c051405e2526306df253d7efbc90aefa12d91e1ae3c"
+  },
+  "uncertainty": "5000 paired family bootstrap draws, fixed nine labels, zero division = 0, seed 42"
+}

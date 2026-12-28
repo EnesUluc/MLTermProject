@@ -10,8 +10,8 @@ from data_utils import (
     TARGET_COL,
     GROUP_COL,
     ID_COL,
-    get_project_root,
-    load_clean_avonet,
+
+
 )
 
 
@@ -106,6 +106,11 @@ def run_quality_audit(df: pd.DataFrame, meta: pd.DataFrame, tables_dir) -> pd.Da
     print("\n--- Target Class & Family Coverage ---")
     print(cls_df.to_string(index=False))
 
+    pd.DataFrame([dict(species=len(df), families=len(fam_sizes), duplicate_rows=exact_dups,
+                       duplicate_names=species_dups, repeated_trait_rows=feat_dups,
+                       conflicting_groups=len(conflict_groups), inferred=(meta["Inference"]=="YES").sum(),
+                       missing=df.isna().sum().sum(), nonpositive=(df[MORPH_COLS]<=0).sum().sum())]
+                 ).to_csv(tables_dir/"training_audit.csv", index=False)
     return summary_df
 
 
@@ -139,7 +144,7 @@ def generate_eda_figures(df: pd.DataFrame, fig_dir) -> None:
     bars = ax.barh(counts.index[::-1], counts.values[::-1], color=colors[::-1], height=0.72)
 
     ax.set_xlabel("Number of Bird Species")
-    ax.set_title("Class Distribution of Trophic.Niche (N = 10,999)")
+    ax.set_title(f"Training set (N = {len(df):,})")
     ax.set_xlim(0, counts.max() * 1.24)
     ax.grid(axis="x", linestyle="--", alpha=0.35)
 
@@ -220,7 +225,7 @@ def generate_eda_figures(df: pd.DataFrame, fig_dir) -> None:
     axes[0].set_yscale("log")
     axes[0].set_xlabel("Species per Taxonomic Family")
     axes[0].set_ylabel("Number of Families (log scale)")
-    axes[0].set_title("(a) Family Size Distribution (243 Families)")
+    axes[0].set_title(f"(a) Family sizes ({df[GROUP_COL].nunique()} families)")
     axes[0].grid(axis="y", linestyle="--", alpha=0.35)
 
     # Panel B: Beak Length vs. Depth across 4 distinct dietary niches
@@ -255,13 +260,3 @@ def generate_eda_figures(df: pd.DataFrame, fig_dir) -> None:
     print(f"\n[OK] Saved 4 IEEE-ready figures to {fig_dir}")
 
 
-if __name__ == "__main__":
-    root = get_project_root()
-    fig_dir = root / "results" / "figures"
-    tables_dir = root / "results" / "tables"
-    fig_dir.mkdir(parents=True, exist_ok=True)
-    tables_dir.mkdir(parents=True, exist_ok=True)
-
-    df_model, df_meta = load_clean_avonet()
-    run_quality_audit(df_model, df_meta, tables_dir)
-    generate_eda_figures(df_model, fig_dir)
