@@ -30,7 +30,7 @@ AvonetModel/
 │   └── final.py                     # M4 rehearsal, model lock, evaluation and reporting
 ├── figures.py                       # Builds M4 comparisons from saved results
 ├── report.pdf                       # IEEE two-column final report
-├── AI_USAGE.md                      # M1–M4 AI-use disclosure
+├── AI_USAGE.md                      # M1–M5 AI-use disclosure
 ├── requirements.txt                 # Pinned Python dependencies
 └── README.md
 ```
